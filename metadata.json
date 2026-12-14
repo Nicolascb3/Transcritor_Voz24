@@ -1,0 +1,6 @@
+{
+  "name": "Voz24 — Estúdio de Locução",
+  "description": "Estúdio de locução em português para gerar, ajustar e exportar áudios de 24 segundos a partir do seu roteiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
